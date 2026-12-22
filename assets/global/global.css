@@ -1,0 +1,74 @@
+/* =========================================================
+   global.css – variáveis e reset
+   Aqui ficam as cores, tamanhos e fontes do projeto.
+   Para mudar o visual, mexa neste arquivo; o style.css
+   só usa esses valores com var(--nome).
+   ========================================================= */
+
+/* ---------- Tema claro (padrão) ---------- */
+
+:root {
+  /* texto */
+  --texto: #14182b;
+  --texto-suave: rgba(20, 24, 43, 0.65);
+
+  /* vidro */
+  --vidro: rgba(255, 255, 255, 0.28);
+  --vidro-forte: rgba(255, 255, 255, 0.45);
+  --vidro-borda: rgba(255, 255, 255, 0.6);
+  --vidro-brilho: rgba(255, 255, 255, 0.7);
+  --sombra: 0 8px 32px rgba(40, 50, 140, 0.18);
+  --sombra-hover: 0 16px 40px rgba(40, 50, 140, 0.26);
+  --blur: 22px;
+
+  /* destaque (azul do iOS) */
+  --destaque: #0a84ff;
+
+  /* fundo */
+  --fundo-base: #e9f1ff;
+  --brilho-1: #7cc4ff;
+  --brilho-2: #ffb3d9;
+  --brilho-3: #b8a6ff;
+
+  /* vidro opaco, usado quando o navegador não tem backdrop-filter */
+  --vidro-reserva: rgba(255, 255, 255, 0.8);
+
+  /* forma */
+  --raio-card: 28px;
+  --raio-pilula: 999px;
+
+  /* tipografia */
+  --fonte: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI",
+    Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* ---------- Tema escuro (segue o sistema) ---------- */
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --texto: #f3f5ff;
+    --texto-suave: rgba(243, 245, 255, 0.7);
+
+    --vidro: rgba(255, 255, 255, 0.08);
+    --vidro-forte: rgba(255, 255, 255, 0.14);
+    --vidro-borda: rgba(255, 255, 255, 0.18);
+    --vidro-brilho: rgba(255, 255, 255, 0.22);
+    --sombra: 0 8px 32px rgba(0, 0, 0, 0.45);
+    --sombra-hover: 0 16px 40px rgba(0, 0, 0, 0.6);
+
+    --fundo-base: #0b0d1c;
+    --brilho-1: #1d4fa8;
+    --brilho-2: #8a2a74;
+    --brilho-3: #4a2fa8;
+
+    --vidro-reserva: rgba(30, 34, 60, 0.92);
+  }
+}
+
+/* ---------- Reset básico ---------- */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
